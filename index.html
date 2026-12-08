@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Fuji English">
+<meta name="theme-color" content="#243b6b"><title>Fuji English</title>
+<link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-180.png">
+<script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class'}</script>
+<style>
+body{font-family:"Hiragino Sans","Noto Sans JP",-apple-system,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,.hd{font-family:"Hiragino Mincho ProN","Noto Serif JP",Georgia,serif}
+.orb{animation:p 1.4s ease-in-out infinite}@keyframes p{50%{transform:scale(1.12);box-shadow:0 0 0 22px rgba(255,107,87,.18)}}
+.flip{transition:transform .35s}@media(prefers-reduced-motion:reduce){.orb,.flip{animation:none;transition:none}}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ff6b57;outline-offset:2px}
+</style></head>
+<body class="bg-[#eef3f8] dark:bg-[#10162b] text-[#1b2540] dark:text-[#e8edf7]"><div id="app"></div>
+<script src="data.js"></script><script src="app.js"></script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js')</script></body></html>
